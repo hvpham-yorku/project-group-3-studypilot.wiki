@@ -13,3 +13,9 @@ Welcome to the StudyPilot Wiki!
 2. Run `./gradlew build`
 3. Open the GUI
 
+Project Overview
+
+StudyPilot is a web-based academic workflow tool designed to support instructors by reducing repetitive administrative tasks. It automatically generates course materials such as quizzes, assignments, surveys, and study guides from uploaded instructional content. The system also manages student inquiries, reusing instructor-approved responses to ensure consistency.
+
+
+
