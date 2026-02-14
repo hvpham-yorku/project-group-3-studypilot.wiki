@@ -1,5 +1,3 @@
-# StudyPilot: Run Guide (ITR1) for a Fresh Machine (Windows + Mac)
-
 ## Goal
 These steps let anyone run the project on a **fresh computer** with only:
 - **Compile / Build**
