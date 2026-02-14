@@ -82,13 +82,9 @@ This layer receives input and calls the business logic, but does not handle data
 
 Dependencies move in one direction only:
 
-```
-
 GUI depends on Business Logic
 Business Logic depends on Data Access
 Data Access depends on Domain Model
-
-```
 
 This prevents tight cohesion between components and allows them to be replaced later without affecting the rest of the system.
 
