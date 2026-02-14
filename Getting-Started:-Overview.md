@@ -19,7 +19,7 @@ Each layer performs a specific role and only interacts with the layer directly b
 
 ---
 
-## Layer Structure
+### Layer Structure
 
 ```
 
@@ -29,7 +29,7 @@ GUILayer → BusinessLogicLayer → DataAccessLayer → DomainModel
 
 ---
 
-## Domain Model
+### Domain Model
 **Location:** `DomainModel/`
 
 Defines the core system data structures.
@@ -41,7 +41,7 @@ This layer represents what the system is (users, data objects) and contains no U
 
 ---
 
-## Data Access Layer
+### Data Access Layer
 **Location:** `DataAccessLayer/`
 
 Handles how data is stored and retrieved.
@@ -53,7 +53,7 @@ In ITR1 this acts as a stub database, storing data in memory instead of using Po
 
 ---
 
-## Business Logic Layer
+### Business Logic Layer
 **Location:** `BusinessLogicLayer/`
 
 Contains the application’s rules and processing.
@@ -65,7 +65,7 @@ This layer controls how login and other operations work, using the repository fo
 
 ---
 
-## GUI Layer
+### GUI Layer
 **Location:** `GUILayer/`
 
 Manages user interaction and application flow.
@@ -78,7 +78,7 @@ This layer receives input and calls the business logic, but does not handle data
 
 ---
 
-## Dependency Flow
+### Dependency Flow
 
 Dependencies move in one direction only:
 
@@ -95,6 +95,6 @@ This prevents tight cohesion between components and allows them to be replaced l
 ---
 
 
-##This structure allows the system to grow while remaining easy to maintain and modify.##
+This structure allows the system to grow while remaining easy to maintain and modify.##
 ```
 
