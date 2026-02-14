@@ -10,3 +10,91 @@ Welcome to the StudyPilot Wiki!
 StudyPilot is a web-based academic workflow tool designed to support instructors by reducing repetitive administrative tasks. The system automatically generates course materials such as quizzes, assignments, surveys, and study guides from uploaded instructional content. It also manages student inquiries, reusing instructor-approved responses to ensure consistency.
 
 Additionally, StudyPilot can create student groups, either randomly or based on survey responses, to facilitate collaboration and group work. The platform streamlines both course content management and student interaction, making academic workflows more efficient for instructors.
+
+
+## System Architecture Organization
+StudyPilot uses a **layered architecture** to separate responsibilities and keep the system organized, maintainable, and easy to extend in later iterations.
+
+Each layer performs a specific role and only interacts with the layer directly below it.
+
+---
+
+## Layer Structure
+
+```
+
+GUILayer → BusinessLogicLayer → DataAccessLayer → DomainModel
+
+```
+
+---
+
+## Domain Model
+**Location:** `DomainModel/`
+
+Defines the core system data structures.
+
+Example:
+- `User.java`
+
+This layer represents what the system is (users, data objects) and contains no UI or database logic.
+
+---
+
+## Data Access Layer
+**Location:** `DataAccessLayer/`
+
+Handles how data is stored and retrieved.
+
+Example:
+- `UserRepo.java`
+
+In ITR1 this acts as a stub database, storing data in memory instead of using PostgreSQL(which was what was used for development)
+
+---
+
+## Business Logic Layer
+**Location:** `BusinessLogicLayer/`
+
+Contains the application’s rules and processing.
+
+Example:
+- `Authentication.java`
+
+This layer controls how login and other operations work, using the repository for data access.
+
+---
+
+## GUI Layer
+**Location:** `GUILayer/`
+
+Manages user interaction and application flow.
+
+Examples:
+- `AuthenticationController.java`
+- `LandingController.java`
+
+This layer receives input and calls the business logic, but does not handle data storage directly.
+
+---
+
+## Dependency Flow
+
+Dependencies move in one direction only:
+
+```
+
+GUI depends on Business Logic
+Business Logic depends on Data Access
+Data Access depends on Domain Model
+
+```
+
+This prevents tight cohesion between components and allows them to be replaced later without affecting the rest of the system.
+
+---
+
+
+##This structure allows the system to grow while remaining easy to maintain and modify.##
+```
+
