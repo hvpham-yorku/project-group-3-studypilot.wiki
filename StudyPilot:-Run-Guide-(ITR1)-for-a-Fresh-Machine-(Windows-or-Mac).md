@@ -83,7 +83,7 @@ From the top menu:
 
 ---
 
-### Step 4 — Run (“Run As…” Equivalent)
+### Step 4: Run (“Run As…” Equivalent)
 1. In the project tree, go to:
 
 ```
@@ -122,7 +122,7 @@ public static void main(String[] args)
 
 ---
 
-### Step 3 — Run (“Run As…”)
+### Step 3: Run (“Run As…”)
 1. Navigate to:
 
 ```
@@ -185,19 +185,6 @@ public static void main(String[] args)
 ```
 
 That is the correct file to **Run As…**
-
----
-
-## Summary (TA Checklist)
-To run StudyPilot (ITR1) on a fresh machine:
-
-1. Install **Java 17**
-2. Open the `studypilot` folder as a **Gradle project**
-3. **Build Project**
-4. **Run As…** the class containing `main()`
-
-No database setup required.
-```
 
 
 
