@@ -91,6 +91,5 @@ This prevents tight cohesion between components and allows them to be replaced l
 ---
 
 
-This structure allows the system to grow while remaining easy to maintain and modify.##
-```
+##This structure allows the system to grow while remaining easy to maintain and modify.##
 
