@@ -1,12 +1,9 @@
-Welcome to the project-group-3-studypilot wiki!
-
-# Getting Started
 Welcome to the StudyPilot Wiki!
 
 ## ITR1 Features
-- Login system
-- Question repository
-- Answer suggestions
+- Login/ Registration system
+- Repository stored account credentials, and questions
+- Role Specific Accounts; Specified at time of account registration where the user is promtped to select if they're a student or professor
 
 ## Project Overview
 
