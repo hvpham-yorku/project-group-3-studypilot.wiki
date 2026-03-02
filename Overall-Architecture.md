@@ -1,3 +1,4 @@
+```text
 📦 project-group-3-studypilot
  ┣ 📂studypilot
  ┃ ┣ 📂gradle
@@ -50,7 +51,7 @@
  ┣ tailwind.config.js
  ┣ Planning_Document.pdf
  ┗ README.md
-
+```
 
 SKETCH:
 [Sketch.pdf](https://github.com/user-attachments/files/25309191/Sketch.pdf)
