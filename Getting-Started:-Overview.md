@@ -1,9 +1,19 @@
-Welcome to the StudyPilot Wiki!
+Welcome to the GroupPilot Wiki!
+
+## ITR2 Features
+- Group Formation based on skill
+- Group Formation based on topic
+- Form survey quiz for group formation
+- stored answers from quiz for formation
 
 ## ITR1 Features
 - Login/ Registration system
 - Repository stored account credentials, and questions
 - Role Specific Accounts; Specified at time of account registration where the user is promtped to select if they're a student or professor
+
+
+## Project Overview Rewrite
+StudyPilot/Group pilot is a web0based academic tool designed to support instructors by creating group formations. The system will automatically generate groups based on a survey, written by the administrator or automatically generated from uploaded instructional content. 
 
 ## Project Overview
 
