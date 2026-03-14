@@ -13,7 +13,7 @@ Welcome to the GroupPilot Wiki!
 
 
 ## Project Overview Rewrite
-StudyPilot/Group pilot is a webbased academic tool designed to support instructors by creating group formations. The system will automatically generate groups based on a survey, written by the administrator or automatically generated from uploaded instructional content. StudyPilot can create student groups, either randomly or based on survey responses, to facilitate collaboration and group work. The platform streamlines both course content management and student interaction, making academic workflows more efficient for instructors.
+StudyPilot/Group pilot is a web-based academic tool designed to support instructors by creating group formations. The system will automatically generate groups based on a survey, written by the administrator or automatically generated from uploaded instructional content. StudyPilot can create student groups, either randomly or based on survey responses, to facilitate collaboration and group work. The platform streamlines both course content management and student interaction, making academic workflows more efficient for instructors.
 
 ## Project Overview
 
