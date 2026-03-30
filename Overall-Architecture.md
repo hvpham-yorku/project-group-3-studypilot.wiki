@@ -14,9 +14,12 @@
  ┃ ┃ ┃ ┃     ┗ 📂studypilot
  ┃ ┃ ┃ ┃       ┣ 📂BusinessLogicLayer
  ┃ ┃ ┃ ┃       ┃ ┣ Authentication.java
+ ┃ ┃ ┃ ┃       ┃ ┣ AvailabilityService.java
  ┃ ┃ ┃ ┃       ┃ ┣ CourseService.java
+ ┃ ┃ ┃ ┃       ┃ ┣ CouseTimeSlotService.java
  ┃ ┃ ┃ ┃       ┃ ┣ GroupFormationAlgorithmService.java
  ┃ ┃ ┃ ┃       ┃ ┣ GroupFormationService.java
+ ┃ ┃ ┃ ┃       ┃ ┣ OpenAiGroupSortingService.java
  ┃ ┃ ┃ ┃       ┃ ┣ StudentPortalService.java
  ┃ ┃ ┃ ┃       ┃ ┗ TeamHealthService.java
  ┃ ┃ ┃ ┃
@@ -24,29 +27,48 @@
  ┃ ┃ ┃ ┃       ┃ ┗ SecurityConfig.java
  ┃ ┃ ┃ ┃
  ┃ ┃ ┃ ┃       ┣ 📂DataAccessLayer
+ ┃ ┃ ┃ ┃       ┃ ┣ AvailabilityRepo.java
  ┃ ┃ ┃ ┃       ┃ ┣ CourseEnrollmentRepo.java
  ┃ ┃ ┃ ┃       ┃ ┣ CourseRepo.java
+ ┃ ┃ ┃ ┃       ┃ ┣ CourseTimeSlotRepo.java
+ ┃ ┃ ┃ ┃       ┃ ┣ FormedGroupMemberRepo.java
+ ┃ ┃ ┃ ┃       ┃ ┣ FormedGroupRepo.java
  ┃ ┃ ┃ ┃       ┃ ┣ GroupFormationActivityRepo.java
  ┃ ┃ ┃ ┃       ┃ ┣ GroupFormationSkillOptionRepo.java
  ┃ ┃ ┃ ┃       ┃ ┣ GroupFormationTopicOptionRepo.java
  ┃ ┃ ┃ ┃       ┃ ┣ StudentGroupPreferencesRepo.java
+ ┃ ┃ ┃ ┃       ┃ ┣ SurveyQuestionOptionRepo.java
+ ┃ ┃ ┃ ┃       ┃ ┣ SurveryQuestionRepo.java
+ ┃ ┃ ┃ ┃       ┃ ┣ SurveyResponseRepo.java
  ┃ ┃ ┃ ┃       ┃ ┣ TeamHealthCheckinRepo.java
+ ┃ ┃ ┃ ┃       ┃ ┣ TeamMemberRepo.java
+ ┃ ┃ ┃ ┃       ┃ ┣ TeamRepo.java
  ┃ ┃ ┃ ┃       ┃ ┣ UserRepo.java
  ┃ ┃ ┃ ┃       ┃ ┗ WeeklySurveyRepo.java
  ┃ ┃ ┃ ┃
  ┃ ┃ ┃ ┃       ┣ 📂DomainModel
+ ┃ ┃ ┃ ┃       ┃ ┣ Availability.java
  ┃ ┃ ┃ ┃       ┃ ┣ Course.java
  ┃ ┃ ┃ ┃       ┃ ┣ CourseEnrollement.java
- ┃ ┃ ┃ ┃       ┃ ┣ CourseFormationActivity.java
- ┃ ┃ ┃ ┃       ┃ ┣ CourseFormationSkillOption.java
- ┃ ┃ ┃ ┃       ┃ ┣ CourseFormationTopicOption.java
+ ┃ ┃ ┃ ┃       ┃ ┣ CourseTimeSlot.java
+ ┃ ┃ ┃ ┃       ┃ ┣ FormedGroup.java
+ ┃ ┃ ┃ ┃       ┃ ┣ GroupFormationActivity.java
+ ┃ ┃ ┃ ┃       ┃ ┣ GroupFormationSkillOption.java
+ ┃ ┃ ┃ ┃       ┃ ┣ GroupFormationTopicOption.java
  ┃ ┃ ┃ ┃       ┃ ┣ StudentGroupPreference.java
+ ┃ ┃ ┃ ┃       ┃ ┣ SurveyQuestion.java
+ ┃ ┃ ┃ ┃       ┃ ┣ SurveryQuestionOption.java
+ ┃ ┃ ┃ ┃       ┃ ┣ SurveyResponse.java
+ ┃ ┃ ┃ ┃       ┃ ┣ Team.java
  ┃ ┃ ┃ ┃       ┃ ┣ TeamHealthCheckin.java
+ ┃ ┃ ┃ ┃       ┃ ┣ TeamMember.java
  ┃ ┃ ┃ ┃       ┃ ┣ User.java
  ┃ ┃ ┃ ┃       ┃ ┗ WeeklySurvey.java
  ┃ ┃ ┃ ┃
  ┃ ┃ ┃ ┃       ┣ 📂GUILayer
  ┃ ┃ ┃ ┃       ┃ ┣ AuthenticationController.java
+ ┃ ┃ ┃ ┃       ┃ ┣ AvailabilityForm.java
+ ┃ ┃ ┃ ┃       ┃ ┣ CourseTimeSlotForm.java
  ┃ ┃ ┃ ┃       ┃ ┣ CreateCourseForm.java
  ┃ ┃ ┃ ┃       ┃ ┣ CreateGroupFormationForm.java
  ┃ ┃ ┃ ┃       ┃ ┣ GroupFormationController.java
@@ -55,12 +77,13 @@
  ┃ ┃ ┃ ┃       ┃ ┣ ProfessorHomeController.java
  ┃ ┃ ┃ ┃       ┃ ┣ RegisterForm.java
  ┃ ┃ ┃ ┃       ┃ ┣ SidebarPagesController.java
+ ┃ ┃ ┃ ┃       ┃ ┣ StudentAvailabilityController.java
+ ┃ ┃ ┃ ┃       ┃ ┣ StudentController.java
  ┃ ┃ ┃ ┃       ┃ ┣ StudentGroupPreferenceForm.java
- ┃ ┃ ┃ ┃       ┃ ┣StudentHomeController.java
- ┃ ┃ ┃ ┃       ┃ ┣StudentJoinCourseForm.java
+ ┃ ┃ ┃ ┃       ┃ ┣ StudentHomeController.java
+ ┃ ┃ ┃ ┃       ┃ ┣ StudentJoinCourseForm.java
  ┃ ┃ ┃ ┃       ┃ ┣ SettingsController.java
- ┃ ┃ ┃ ┃       ┃ ┣ TeamHealthController.java
- ┃ ┃ ┃ ┃       ┃ ┗ StudypilotApplication.java
+ ┃ ┃ ┃ ┃       ┃ ┗ TeamHealthController.java
  ┃ ┃ ┃ ┗ 📂resources
  ┃ ┃ ┃ 
  ┃ ┃ ┗ 📂test
