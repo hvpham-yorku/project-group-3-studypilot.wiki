@@ -1,5 +1,19 @@
 Welcome to the GroupPilot Wiki!
 
+## ITR3 Features
+- Student can submit their weekly team health check-in survey
+- Student can view their past weekly health check-in history
+- Professor can publish weekly surveys for courses
+- Professor can view weekly health summary and missing submissions per course
+- Visual health indicators (green/yellow/red) on student check-in history
+- Student can submit team availability and time slot preferences
+- Professor can view team availability and overlapping time slots for scheduling
+- Student can submit group formation survey with skills, interests and preferences
+- AI-powered automatic group sorting based on survey responses
+- Professor can view formed groups and move students between groups
+- Student can view their assigned group and team members
+- Bug fixes and code quality improvements
+- Expanded unit test coverage across service and repository layers
 
 ## ITR2 Features
 - Group Formation based on skill
