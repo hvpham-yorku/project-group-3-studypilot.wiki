@@ -17,8 +17,8 @@
  ┃ ┃ ┃ ┃       ┃ ┣ CourseService.java
  ┃ ┃ ┃ ┃       ┃ ┣ GroupFormationAlgorithmService.java
  ┃ ┃ ┃ ┃       ┃ ┣ GroupFormationService.java
- ┃ ┃ ┃ ┃       ┃ ┣ QuizService.java
- ┃ ┃ ┃ ┃       ┃ ┗ StudentPortalService.java
+ ┃ ┃ ┃ ┃       ┃ ┣ StudentPortalService.java
+ ┃ ┃ ┃ ┃       ┃ ┗ TeamHealthService.java
  ┃ ┃ ┃ ┃
  ┃ ┃ ┃ ┃       ┣ 📂Configuration
  ┃ ┃ ┃ ┃       ┃ ┗ SecurityConfig.java
@@ -29,12 +29,10 @@
  ┃ ┃ ┃ ┃       ┃ ┣ GroupFormationActivityRepo.java
  ┃ ┃ ┃ ┃       ┃ ┣ GroupFormationSkillOptionRepo.java
  ┃ ┃ ┃ ┃       ┃ ┣ GroupFormationTopicOptionRepo.java
- ┃ ┃ ┃ ┃       ┃ ┣ QuizQuestionRepo.java
- ┃ ┃ ┃ ┃       ┃ ┣ QuizSubmissionAnswerRepo.java
- ┃ ┃ ┃ ┃       ┃ ┣ QuizSubmissionRepo.java
- ┃ ┃ ┃ ┃       ┃ ┣ QuizTestRepo.java
  ┃ ┃ ┃ ┃       ┃ ┣ StudentGroupPreferencesRepo.java
- ┃ ┃ ┃ ┃       ┃ ┗ UserRepo.java
+ ┃ ┃ ┃ ┃       ┃ ┣ TeamHealthCheckinRepo.java
+ ┃ ┃ ┃ ┃       ┃ ┣ UserRepo.java
+ ┃ ┃ ┃ ┃       ┃ ┗ WeeklySurveyRepo.java
  ┃ ┃ ┃ ┃
  ┃ ┃ ┃ ┃       ┣ 📂DomainModel
  ┃ ┃ ┃ ┃       ┃ ┣ Course.java
@@ -42,12 +40,10 @@
  ┃ ┃ ┃ ┃       ┃ ┣ CourseFormationActivity.java
  ┃ ┃ ┃ ┃       ┃ ┣ CourseFormationSkillOption.java
  ┃ ┃ ┃ ┃       ┃ ┣ CourseFormationTopicOption.java
- ┃ ┃ ┃ ┃       ┃ ┣ QuizQuestion.java
- ┃ ┃ ┃ ┃       ┃ ┣ QuizSubmission.java
- ┃ ┃ ┃ ┃       ┃ ┣ QuizSubmissionAnswer.java
- ┃ ┃ ┃ ┃       ┃ ┣ QuizTest.java
  ┃ ┃ ┃ ┃       ┃ ┣ StudentGroupPreference.java
- ┃ ┃ ┃ ┃       ┃ ┗ User.java
+ ┃ ┃ ┃ ┃       ┃ ┣ TeamHealthCheckin.java
+ ┃ ┃ ┃ ┃       ┃ ┣ User.java
+ ┃ ┃ ┃ ┃       ┃ ┗ WeeklySurvey.java
  ┃ ┃ ┃ ┃
  ┃ ┃ ┃ ┃       ┣ 📂GUILayer
  ┃ ┃ ┃ ┃       ┃ ┣ AuthenticationController.java
@@ -63,6 +59,7 @@
  ┃ ┃ ┃ ┃       ┃ ┣StudentHomeController.java
  ┃ ┃ ┃ ┃       ┃ ┣StudentJoinCourseForm.java
  ┃ ┃ ┃ ┃       ┃ ┣ SettingsController.java
+ ┃ ┃ ┃ ┃       ┃ ┣ TeamHealthController.java
  ┃ ┃ ┃ ┃       ┃ ┗ StudypilotApplication.java
  ┃ ┃ ┃ ┗ 📂resources
  ┃ ┃ ┃ 
@@ -73,14 +70,18 @@
  ┃ ┃         ┗ 📂studypilot
  ┃ ┃           ┣ AuthenticationControllerTests.java
  ┃ ┃           ┣ AuthenticationTests.java
+ ┃ ┃           ┣ AvailabilityServiceTest.java
  ┃ ┃           ┣ CourseRepoTest.java
  ┃ ┃           ┣ CourseServiceTest.java
+ ┃ ┃           ┣ GroupFormationServiceTest.java
  ┃ ┃           ┣ LandingControllerTests.java
  ┃ ┃           ┣ LoginFormTests.java
  ┃ ┃           ┣ ProfessorHomeControllerTests.java
  ┃ ┃           ┣ RegisterFormTests.java
  ┃ ┃           ┣ StudentHomeControllerTests.java
+ ┃ ┃           ┣ StudentPortalServiceTest.java
  ┃ ┃           ┣ StudypilotApplicationTests.java
+ ┃ ┃           ┣ TeamHealthServiceTest.java
  ┃ ┃           ┣ UserRepoTest.java
  ┃ ┃           ┗ UserTests.java
  ┣ .gitattributes
